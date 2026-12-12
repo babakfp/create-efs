@@ -188,12 +188,6 @@ if (!isVsCodeTerminal()) {
 // These files are prefix because they are ignored by the NPM registry. https://docs.npmjs.com/cli/v10/configuring-npm/package-json#files
 await rename(join(clientCwd, "..gitignore"), join(clientCwd, ".gitignore"))
 
-if (process.platform === "darwin") {
-    await editFile(join(clientCwd, ".gitignore"), (content) =>
-        prependLines(content, "/node_modules/", [".DS_Store"]),
-    )
-}
-
 if (prompts.db || (!prompts.db && prompts.env)) {
     await editFile(join(clientCwd, ".gitignore"), (content) =>
         appendLines(content, "/.svelte-kit/", [
