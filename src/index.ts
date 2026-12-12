@@ -323,20 +323,20 @@ if (prompts.svelteAdapter !== SVELTE_ADAPTERS.Auto) {
     // ---
 
     await editFile(join(clientCwd, ".gitignore"), (content) => {
-        const replaceWith: string[] = []
+        const lines: string[] = []
 
         if (
             prompts.svelteAdapter === "@sveltejs/adapter-node"
             || prompts.svelteAdapter === "@sveltejs/adapter-static"
         ) {
-            replaceWith.push("/build/")
+            lines.push("/build/")
         } else if (prompts.svelteAdapter === "@sveltejs/adapter-vercel") {
-            replaceWith.push("/.vercel/")
+            lines.push("/.vercel/")
         } else if (prompts.svelteAdapter === "@sveltejs/adapter-netlify") {
-            replaceWith.push("/.netlify/")
+            lines.push("/.netlify/")
         }
 
-        return appendLines(content, "/.svelte-kit/", replaceWith)
+        return appendLines(content, "/.svelte-kit/", lines)
     })
 
     // ---
