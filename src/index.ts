@@ -181,6 +181,10 @@ if (prompts.namePath !== "" && !exists(appCwd)) {
 
 await copyDir(join(cmd, "templates", "SvelteKit"), clientCwd)
 
+if (!isVsCodeTerminal()) {
+    await removeDir(join(clientCwd, ".vscode"))
+}
+
 // These files are prefix because they are ignored by the NPM registry. https://docs.npmjs.com/cli/v10/configuring-npm/package-json#files
 await rename(join(clientCwd, "..gitignore"), join(clientCwd, ".gitignore"))
 
