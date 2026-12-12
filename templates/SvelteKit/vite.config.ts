@@ -29,7 +29,7 @@ function errorDotHTML(): Plugin {
         )
     }
 
-    const i = path.join(process.cwd(), "src", "lib", "app.css")
+    const i = path.join(process.cwd(), "src", "app.css")
     const o = path.join(process.cwd(), "static", "error.css")
     const e = path.join(process.cwd(), "src", "error.html")
 

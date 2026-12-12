@@ -277,7 +277,6 @@ if (prompts.db) {
 
     const typeGenOutputPath = join(
         "src",
-        "lib",
         prompts.realtimeDb ? "" : "server",
         "pb",
         "types.ts",
@@ -371,10 +370,9 @@ if (prompts.scaffold) {
             "templates",
             "SvelteKit Simple Scaffold",
             "src",
-            "lib",
             "app.css",
         ),
-        join(clientCwd, "src", "lib", "app.css"),
+        join(clientCwd, "src", "app.css"),
     )
     await copyDir(
         join(cmd, "templates", "SvelteKit Simple Scaffold", "static"),
