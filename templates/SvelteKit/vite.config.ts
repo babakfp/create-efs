@@ -10,9 +10,11 @@ export default defineConfig({
     plugins: [
         tailwindcss(),
         sveltekit({
-            preprocess: vitePreprocess(),
-            compilerOptions: { discloseVersion: false, modernAst: true },
             adapter: adapter(),
+            preprocess: vitePreprocess(),
+            compilerOptions: {
+                discloseVersion: false,
+            },
         }),
         errorDotHTML(),
     ],
