@@ -423,10 +423,6 @@ try {
         pnpmDevDeps.push(prompts.svelteAdapter)
     }
 
-    if (prompts.scaffold) {
-        pnpmDevDeps.push("remeda")
-    }
-
     if (pnpmDevDeps.length) {
         commands.push(`pnpm add --prefer-offline -D ${pnpmDevDeps.join(" ")}`)
     }
