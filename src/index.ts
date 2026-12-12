@@ -359,18 +359,46 @@ if (prompts.scaffold) {
         join(clientCwd, "src", "error.html"),
     )
     await copyFile(
-        join(
-            cmd,
-            "templates",
-            "SvelteKit Simple Scaffold",
-            "src",
-            "app.css",
-        ),
+        join(cmd, "templates", "SvelteKit Simple Scaffold", "src", "app.css"),
         join(clientCwd, "src", "app.css"),
     )
     await copyDir(
         join(cmd, "templates", "SvelteKit Simple Scaffold", "static"),
         join(clientCwd, "static"),
+    )
+
+    await copyDir(
+        join(cmd, "templates", "SvelteKit Simple Scaffold", "src", "assets"),
+        join(clientCwd, "src", "assets"),
+    )
+    await editFile(
+        join(clientCwd, "src", "routes", "+layout.svelte"),
+        (content) => {
+            content = appendLines(content, `import "#/app.css"`, [
+                `    import IconDark from "#/assets/IconDark.svg"`,
+                `    import IconDarkDev from "#/assets/IconDarkDev.svg"`,
+                `    import IconLight from "#/assets/IconLight.svg"`,
+                `    import IconLightDev from "#/assets/IconLightDev.svg"`,
+            ])
+
+            content = appendLines(content, `</script>`, [
+                ``,
+                `<svelte:head>`,
+                `    <link`,
+                `        rel="icon"`,
+                `        href={import.meta.env.DEV ? IconLightDev : IconLight}`,
+                `        media="(prefers-color-scheme: dark)"`,
+                `    />`,
+                `    <link`,
+                `        rel="icon"`,
+                `        href={import.meta.env.DEV ? IconDarkDev : IconDark}`,
+                `        media="(prefers-color-scheme: light)"`,
+                `    />`,
+                `</svelte:head>`,
+            ])
+
+            return content
+        },
     )
 }
 
