@@ -3,7 +3,7 @@
         "dev": "vite dev",
         "build": "vite build",
         "preview": "vite preview",
-        "format": "prettier --log-level=warn -w .",
+        "fmt": "prettier --log-level=warn -w .",
         "prepare": "svelte-kit sync",
         "predev": "svelte-kit sync",
         "prebuild": "svelte-kit sync",

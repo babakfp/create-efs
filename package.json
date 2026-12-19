@@ -6,7 +6,7 @@
     "scripts": {
         "dev": "pnpm rmDist && tsc -w",
         "build": "pnpm rmDist && tsc",
-        "format": "prettier --log-level=warn -w .",
+        "fmt": "prettier --log-level=warn -w .",
         "prepublishOnly": "pnpm cleanTemplate && tsc",
         "cleanTemplate": "node -e \"const fs=require('fs');fs.globSync('templates/SvelteKit/{node_modules,.svelte-kit,static/error.css,vite.config.*.timestamp-*,pnpm-lock.yaml}').forEach(_ => fs.rmSync(_, { recursive: true, force: true }))\"",
         "rmDist": "node -e \"require('fs').rmSync('./dist', { recursive: true, force: true })\""
