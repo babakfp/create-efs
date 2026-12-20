@@ -1,9 +1,9 @@
 {
     "scripts": {
         "dev": "vite dev",
+        "fmt": "prettier --log-level=warn -w .",
         "build": "vite build -l=warn",
         "preview": "vite preview",
-        "fmt": "prettier --log-level=warn -w .",
         "prepare": "svelte-kit sync",
         "predev": "svelte-kit sync",
         "prebuild": "svelte-kit sync",
