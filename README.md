@@ -138,7 +138,6 @@ These extensions are useful.
     "prettier.semi": false, // Keep code clean by removing semicolons.
     "prettier.tabWidth": 4, // Improve readability.
     "prettier.experimentalTernaries": true,
-    "prettier.htmlWhitespaceSensitivity": "ignore",
     "prettier.experimentalOperatorPosition": "start",
 
     // Extension: [Inline Fold](https://marketplace.visualstudio.com/items?itemName=moalamri.inline-fold)
