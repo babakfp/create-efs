@@ -21,6 +21,18 @@
     --color-gray-900: oklch(0.205 0 0); /* --color-neutral-900 */
     --color-gray-950: oklch(0.145 0 0); /* --color-neutral-950 */
 
+    --color-accent-50: oklch(98% 0.016 73.684); /* --color-orange-50 */
+    --color-accent-100: oklch(95.4% 0.038 75.164); /* --color-orange-100 */
+    --color-accent-200: oklch(90.1% 0.076 70.697); /* --color-orange-200 */
+    --color-accent-300: oklch(83.7% 0.128 66.29); /* --color-orange-300 */
+    --color-accent-400: oklch(75% 0.183 55.934); /* --color-orange-400 */
+    --color-accent-500: oklch(70.5% 0.213 47.604); /* --color-orange-500 */
+    --color-accent-600: oklch(64.6% 0.222 41.116); /* --color-orange-600 */
+    --color-accent-700: oklch(55.3% 0.195 38.402); /* --color-orange-700 */
+    --color-accent-800: oklch(47% 0.157 37.304); /* --color-orange-800 */
+    --color-accent-900: oklch(40.8% 0.123 38.172); /* --color-orange-900 */
+    --color-accent-950: oklch(26.6% 0.079 36.259); /* --color-orange-950 */
+
     --color-foreground: oklch(0.985 0 0); /* --color-neutral-50 */
     --color-background: oklch(0.145 0 0); /* --color-neutral-950 */
 
@@ -46,6 +58,7 @@
     :root {
         font-synthesis: none;
         interpolate-size: allow-keywords;
+        accent-color: var(--color-accent-300);
     }
     * {
         @apply drag-none [outline:transparent];
