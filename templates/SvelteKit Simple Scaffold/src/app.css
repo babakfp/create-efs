@@ -62,6 +62,9 @@
         interpolate-size: allow-keywords;
         accent-color: var(--color-accent-300);
     }
+    ::selection {
+        background: var(--color-accent-800);
+    }
     * {
         @apply drag-none [outline:transparent];
     }
