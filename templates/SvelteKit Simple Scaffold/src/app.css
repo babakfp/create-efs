@@ -35,6 +35,10 @@
     @apply mx-auto max-w-(--breakpoint-xl) px-4;
 }
 
+@utility flex-balance {
+    flex-wrap: balance;
+}
+
 @layer base {
     :root {
         font-synthesis: none;
