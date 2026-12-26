@@ -24,6 +24,9 @@
     --color-foreground: oklch(0.985 0 0); /* --color-neutral-50 */
     --color-background: oklch(0.145 0 0); /* --color-neutral-950 */
 
+    /* Problem: `.list-inside` puts the bullet on its own line when `li` contains a block element (e.g. `p`). Fix: use `.pl-list-inside` instead. */
+    --spacing-list-inside: 0.95em;
+
     --radius-lg: initial;
     --radius: 0.5rem; /* --radius-lg */
 
