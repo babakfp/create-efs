@@ -41,9 +41,6 @@
     /* Problem: `.list-inside` puts the bullet on its own line when `li` contains a block element (e.g. `p`). Fix: use `.pl-list-inside` instead. */
     --spacing-list-inside: 0.95em;
 
-    --radius-lg: initial;
-    --radius: 0.5rem; /* --radius-lg */
-
     --font-sans: "Geist Variable";
     --font-mono: "Geist Mono Variable";
 }
