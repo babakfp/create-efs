@@ -38,6 +38,7 @@
 @layer base {
     :root {
         font-synthesis: none;
+        interpolate-size: allow-keywords;
     }
     * {
         @apply drag-none [outline:transparent];
